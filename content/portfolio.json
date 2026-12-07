@@ -858,7 +858,7 @@
       "endDate": "2026-06",
       "isCurrent": false,
       "technologies": [
-        "C#, ASP.NET Core, Web API, MongoDB, React"
+        "C#, ASP.NET Core, Web API, MongoDB, React 18"
       ],
       "image": "",
       "liveUrl": "",
