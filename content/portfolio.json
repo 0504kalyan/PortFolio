@@ -807,7 +807,7 @@
     },
     {
       "id": "psms",
-      "displayOrder": 5,
+      "displayOrder": 6,
       "isVisible": true,
       "status": "active",
       "title": "PSMS",
@@ -840,7 +840,7 @@
     },
     {
       "id": "cloudaccelerator-reqenabler",
-      "displayOrder": 6,
+      "displayOrder": 5,
       "isVisible": true,
       "status": "active",
       "title": "CloudAccelerator-ReqEnabler",
