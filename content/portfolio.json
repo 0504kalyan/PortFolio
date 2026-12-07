@@ -734,7 +734,7 @@
     },
     {
       "id": "gastly",
-      "displayOrder": 3,
+      "displayOrder": 4,
       "isVisible": true,
       "status": "active",
       "title": "Gastly",
@@ -840,7 +840,7 @@
     },
     {
       "id": "cloudaccelerator-reqenabler",
-      "displayOrder": 4,
+      "displayOrder": 3,
       "isVisible": true,
       "status": "active",
       "title": "CloudAccelerator-ReqEnabler",
