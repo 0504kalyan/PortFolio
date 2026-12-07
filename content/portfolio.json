@@ -837,6 +837,34 @@
       "githubUrl": "",
       "accent": "#E06C75",
       "featured": false
+    },
+    {
+      "id": "cloudaccelerator-reqenabler",
+      "displayOrder": 6,
+      "isVisible": true,
+      "status": "active",
+      "title": "CloudAccelerator-ReqEnabler",
+      "tagline": "",
+      "description": "CloudAccelerator is an AI chatbot application that allows users to upload multiple files and retrieve relevant information based on the files’ data and user prompts. It uses artificial intelligence to simulate human-like conversations, understand natural language, and generate intelligent responses or related content in the browser based on user searches.",
+      "responsibilities": [
+        "Responsible for creating the user interface (UI) for the chatbot.",
+        "Built server-side logic and APIs that connect the chatbot to databases, services, and other systems.",
+        "Shared system knowledge and updated/modified design documents.",
+        "Implemented features based on the client's requirements.",
+        "Analyzed and maintained the database.",
+        "Created queries to generate reports based on given conditions."
+      ],
+      "startDate": "2026-01",
+      "endDate": "2026-06",
+      "isCurrent": false,
+      "technologies": [
+        "C#, ASP.NET Core, Web API, MongoDB, React"
+      ],
+      "image": "",
+      "liveUrl": "",
+      "githubUrl": "",
+      "accent": "#C778DD",
+      "featured": false
     }
   ],
   "certifications": [],
