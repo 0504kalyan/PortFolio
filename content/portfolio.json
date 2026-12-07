@@ -770,7 +770,7 @@
     },
     {
       "id": "amr",
-      "displayOrder": 4,
+      "displayOrder": 5,
       "isVisible": true,
       "status": "active",
       "title": "AMR",
@@ -840,7 +840,7 @@
     },
     {
       "id": "cloudaccelerator-reqenabler",
-      "displayOrder": 5,
+      "displayOrder": 4,
       "isVisible": true,
       "status": "active",
       "title": "CloudAccelerator-ReqEnabler",
