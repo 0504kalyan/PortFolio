@@ -700,7 +700,7 @@
     },
     {
       "id": "ipay-billpay",
-      "displayOrder": 2,
+      "displayOrder": 3,
       "isVisible": true,
       "status": "active",
       "title": "iPay-BillPay",
@@ -840,7 +840,7 @@
     },
     {
       "id": "cloudaccelerator-reqenabler",
-      "displayOrder": 3,
+      "displayOrder": 2,
       "isVisible": true,
       "status": "active",
       "title": "CloudAccelerator-ReqEnabler",
