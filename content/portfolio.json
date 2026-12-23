@@ -854,8 +854,8 @@
         "Analyzed and maintained the database.",
         "Created queries to generate reports based on given conditions."
       ],
-      "startDate": "2026-01",
-      "endDate": "2026-06",
+      "startDate": "2025-01",
+      "endDate": "2025-06",
       "isCurrent": false,
       "technologies": [
         "C#, ASP.NET Core, Web API, MongoDB, React 18"
