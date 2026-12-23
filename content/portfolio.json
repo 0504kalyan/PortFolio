@@ -677,7 +677,7 @@
         "Worked on API contract alignment between Angular services and .NET Core microservices with unit test coverage.",
         "Leveraged AI coding assistants (GitHub Copilot, Cursor, and Claude) for rapid root-cause analysis, query and API performance optimization, and automated code generation across the Auth, Library, and Campaign microservices, accelerating debugging cycles and feature delivery."
       ],
-      "startDate": "2025-01",
+      "startDate": "2025-11",
       "endDate": "2026-10",
       "isCurrent": false,
       "technologies": [
